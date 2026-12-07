@@ -1,4 +1,4 @@
-# Tsogo Sun Gaming (JSE: TSG)
+## Tsogo Sun Gaming (JSE: TSG)
 
 ## Independent Equity Research Project
 
