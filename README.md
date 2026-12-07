@@ -10,7 +10,8 @@ portfolio purposes.
 
 | Company | Sector | Status |
 |----------|-----------|---------|
-| Tsogo Sun Gaming | Gaming & Hospitality | In Progress |
+| Tsogo Sun Gaming | Gaming & Hospitality | Completed |
+| Pepkor | Retail | Completed
 
 ## Skills Demonstrated
 
